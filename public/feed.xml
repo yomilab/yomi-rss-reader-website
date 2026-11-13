@@ -6,7 +6,14 @@
     <atom:link href="https://reader.yomilab.app/feed.xml" rel="self" type="application/rss+xml" />
     <description>Release notes for Yomi Reader.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 05 Nov 2026 03:09:13 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 13 Nov 2026 03:31:32 GMT</lastBuildDate>
+    <item>
+      <title>Yomi Reader 2.1.0</title>
+      <link>https://reader.yomilab.app/changelog/#v2.1.0</link>
+      <guid isPermaLink="false">kiji-release-v2.1.0</guid>
+      <pubDate>Fri, 13 Nov 2026 03:31:32 GMT</pubDate>
+      <description><![CDATA[<h3>New</h3><ul><li>New Ivory reader theme.</li><li>A highlight glides to the open article in the list.</li><li>Enter opens the highlighted article.</li></ul><h3>Improved</h3><ul><li>The podcast mini player stays up, can queue episodes from the article, and can be dragged.</li><li>The podcast mini player is smaller and opens up to all its controls when you hover over it.</li></ul><h3>Fixed</h3><ul><li>When a site blocks the full article, reader mode now shows the feed's version with an Open in Browser button.</li><li>Reader mode no longer comes up blank on some news sites.</li><li>Wide images in articles keep their shape.</li><li>The open article keeps a thin outline in the list, including when you move with the keyboard.</li><li>The episode player keeps its full width while an article loads.</li><li>Security updates for zip files and secure connections.</li></ul>]]></description>
+    </item>
     <item>
       <title>Yomi Reader 2.0.0</title>
       <link>https://reader.yomilab.app/changelog/#v2.0.0</link>
