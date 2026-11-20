@@ -1,5 +1,61 @@
 [
   {
+    "version": "2.2.0",
+    "tag": "v2.2.0",
+    "date": "2026-11-20T07:33:29Z",
+    "assetsUrl": "https://github.com/yomilab/yomi-rss-reader/releases/tag/v2.2.0",
+    "notes": {
+      "sections": [
+        {
+          "title": "New",
+          "items": [
+            "Use ← or H to reach the sidebar, J or K to move the highlight between sources, Enter to open one, and → or L to return to the article list."
+          ]
+        },
+        {
+          "title": "Improved",
+          "items": [
+            "Circle is now the default icon for Yomi Reader and its Claude Desktop extension, and the app keeps your existing icon choice."
+          ]
+        }
+      ],
+      "translations": {
+        "zh-Hans": {
+          "sections": [
+            {
+              "title": "新功能",
+              "items": [
+                "在文章列表中按 ← 或 H 可跳到侧边栏，按 J 或 K 可在订阅源之间移动高亮，按 Enter 打开当前订阅源，按 → 或 L 返回文章列表。"
+              ]
+            },
+            {
+              "title": "改进",
+              "items": [
+                "Yomi Reader 及其 Claude Desktop 扩展现在默认使用 Circle 图标，应用会保留你已选择的图标。"
+              ]
+            }
+          ]
+        },
+        "ja": {
+          "sections": [
+            {
+              "title": "新機能",
+              "items": [
+                "記事一覧から ← または H でサイドバーに移動し、J または K でソースを選び、Enter で開けます。→ または L で記事一覧に戻れます。"
+              ]
+            },
+            {
+              "title": "改善",
+              "items": [
+                "Yomi Reader と Claude Desktop 拡張機能の標準アイコンが Circle になりました。アプリで選んでいたアイコンはそのまま使えます。"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
     "version": "2.1.0",
     "tag": "v2.1.0",
     "date": "2026-11-13T03:31:32Z",
