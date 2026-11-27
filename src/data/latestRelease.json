@@ -1,21 +1,16 @@
 {
   "productName": "Yomi Reader",
-  "version": "2.2.0",
-  "tag": "v2.2.0",
-  "date": "2026-11-20T07:33:29Z",
-  "notesUrl": "https://reader.yomilab.app/changelog/#v2.2.0",
+  "version": "2.2.1",
+  "tag": "v2.2.1",
+  "date": "2026-11-27T11:06:27Z",
+  "notesUrl": "https://reader.yomilab.app/changelog/#v2.2.1",
   "notes": {
     "sections": [
       {
-        "title": "New",
+        "title": "Fixed",
         "items": [
-          "Use ← or H to reach the sidebar, J or K to move the highlight between sources, Enter to open one, and → or L to return to the article list."
-        ]
-      },
-      {
-        "title": "Improved",
-        "items": [
-          "Circle is now the default icon for Yomi Reader and its Claude Desktop extension, and the app keeps your existing icon choice."
+          "Opening a newly imported station or feed for the first time now shows the loading shimmer until articles arrive instead of an empty list.",
+          "Switching to Saved or other Library views no longer briefly flashes an empty view or delays background feed updates."
         ]
       }
     ],
@@ -23,15 +18,10 @@
       "zh-Hans": {
         "sections": [
           {
-            "title": "新功能",
+            "title": "修复",
             "items": [
-              "在文章列表中按 ← 或 H 可跳到侧边栏，按 J 或 K 可在订阅源之间移动高亮，按 Enter 打开当前订阅源，按 → 或 L 返回文章列表。"
-            ]
-          },
-          {
-            "title": "改进",
-            "items": [
-              "Yomi Reader 及其 Claude Desktop 扩展现在默认使用 Circle 图标，应用会保留你已选择的图标。"
+              "首次打开新导入的站点分组或订阅源时，现在会在文章到达前保持加载微光效果，不再显示空白列表。",
+              "切换到 Saved 或其他 Library 视图时，不再短暂闪现空白页面或延迟后台订阅源更新。"
             ]
           }
         ]
@@ -39,15 +29,10 @@
       "ja": {
         "sections": [
           {
-            "title": "新機能",
+            "title": "修正",
             "items": [
-              "記事一覧から ← または H でサイドバーに移動し、J または K でソースを選び、Enter で開けます。→ または L で記事一覧に戻れます。"
-            ]
-          },
-          {
-            "title": "改善",
-            "items": [
-              "Yomi Reader と Claude Desktop 拡張機能の標準アイコンが Circle になりました。アプリで選んでいたアイコンはそのまま使えます。"
+              "インポート直後のステーションやフィードを初めて開いたとき、記事が届くまで空の一覧ではなく読み込み中のシマー表示を保つようになりました。",
+              "Saved や他の Library ビューに切り替えたとき、一瞬空の一覧が表示されたり、バックグラウンドのフィード更新が遅れたりしなくなりました。"
             ]
           }
         ]
@@ -55,7 +40,7 @@
     }
   },
   "updatesFeedUrl": "https://reader.yomilab.app/feed.xml",
-  "checksumsUrl": "https://github.com/yomilab/yomi-rss-reader/releases/tag/v2.2.0",
+  "checksumsUrl": "https://github.com/yomilab/yomi-rss-reader/releases/tag/v2.2.1",
   "downloadOptions": [
     {
       "id": "linux-aarch64-appimage",
@@ -63,10 +48,10 @@
       "label": "Linux ARM64",
       "detail": "Portable AppImage for ARM64 Linux",
       "fileType": "APPIMAGE",
-      "fileName": "Yomi-Reader-2.2.0-linux-aarch64.AppImage",
-      "version": "2.2.0",
-      "url": "https://github.com/yomilab/yomi-rss-reader/releases/download/v2.2.0/Yomi-Reader-2.2.0-linux-aarch64.AppImage",
-      "size": 97049096
+      "fileName": "Yomi-Reader-2.2.1-linux-aarch64.AppImage",
+      "version": "2.2.1",
+      "url": "https://github.com/yomilab/yomi-rss-reader/releases/download/v2.2.1/Yomi-Reader-2.2.1-linux-aarch64.AppImage",
+      "size": 97045000
     },
     {
       "id": "linux-aarch64-deb",
@@ -74,10 +59,10 @@
       "label": "Linux ARM64 Debian/Ubuntu",
       "detail": "For ARM64 Debian, Ubuntu, and compatible distributions",
       "fileType": "DEB",
-      "fileName": "Yomi-Reader-2.2.0-linux-aarch64.deb",
-      "version": "2.2.0",
-      "url": "https://github.com/yomilab/yomi-rss-reader/releases/download/v2.2.0/Yomi-Reader-2.2.0-linux-aarch64.deb",
-      "size": 24483936
+      "fileName": "Yomi-Reader-2.2.1-linux-aarch64.deb",
+      "version": "2.2.1",
+      "url": "https://github.com/yomilab/yomi-rss-reader/releases/download/v2.2.1/Yomi-Reader-2.2.1-linux-aarch64.deb",
+      "size": 24468050
     },
     {
       "id": "linux-aarch64-rpm",
@@ -85,10 +70,10 @@
       "label": "Linux ARM64 Fedora/RHEL",
       "detail": "For ARM64 Fedora, RHEL, and compatible distributions",
       "fileType": "RPM",
-      "fileName": "Yomi-Reader-2.2.0-linux-aarch64.rpm",
-      "version": "2.2.0",
-      "url": "https://github.com/yomilab/yomi-rss-reader/releases/download/v2.2.0/Yomi-Reader-2.2.0-linux-aarch64.rpm",
-      "size": 24492073
+      "fileName": "Yomi-Reader-2.2.1-linux-aarch64.rpm",
+      "version": "2.2.1",
+      "url": "https://github.com/yomilab/yomi-rss-reader/releases/download/v2.2.1/Yomi-Reader-2.2.1-linux-aarch64.rpm",
+      "size": 24497216
     },
     {
       "id": "linux-x86_64-appimage",
@@ -96,9 +81,9 @@
       "label": "Linux x64",
       "detail": "Portable AppImage for most Linux desktops",
       "fileType": "APPIMAGE",
-      "fileName": "Yomi-Reader-2.2.0-linux-x86_64.AppImage",
-      "version": "2.2.0",
-      "url": "https://github.com/yomilab/yomi-rss-reader/releases/download/v2.2.0/Yomi-Reader-2.2.0-linux-x86_64.AppImage",
+      "fileName": "Yomi-Reader-2.2.1-linux-x86_64.AppImage",
+      "version": "2.2.1",
+      "url": "https://github.com/yomilab/yomi-rss-reader/releases/download/v2.2.1/Yomi-Reader-2.2.1-linux-x86_64.AppImage",
       "size": 98671096
     },
     {
@@ -107,10 +92,10 @@
       "label": "Linux x64 Debian/Ubuntu",
       "detail": "For Debian, Ubuntu, and compatible distributions",
       "fileType": "DEB",
-      "fileName": "Yomi-Reader-2.2.0-linux-x86_64.deb",
-      "version": "2.2.0",
-      "url": "https://github.com/yomilab/yomi-rss-reader/releases/download/v2.2.0/Yomi-Reader-2.2.0-linux-x86_64.deb",
-      "size": 24279698
+      "fileName": "Yomi-Reader-2.2.1-linux-x86_64.deb",
+      "version": "2.2.1",
+      "url": "https://github.com/yomilab/yomi-rss-reader/releases/download/v2.2.1/Yomi-Reader-2.2.1-linux-x86_64.deb",
+      "size": 24247098
     },
     {
       "id": "linux-x86_64-rpm",
@@ -118,10 +103,10 @@
       "label": "Linux x64 Fedora/RHEL",
       "detail": "For Fedora, RHEL, and compatible distributions",
       "fileType": "RPM",
-      "fileName": "Yomi-Reader-2.2.0-linux-x86_64.rpm",
-      "version": "2.2.0",
-      "url": "https://github.com/yomilab/yomi-rss-reader/releases/download/v2.2.0/Yomi-Reader-2.2.0-linux-x86_64.rpm",
-      "size": 24253370
+      "fileName": "Yomi-Reader-2.2.1-linux-x86_64.rpm",
+      "version": "2.2.1",
+      "url": "https://github.com/yomilab/yomi-rss-reader/releases/download/v2.2.1/Yomi-Reader-2.2.1-linux-x86_64.rpm",
+      "size": 24254632
     },
     {
       "id": "mac-arm64-zip",
@@ -129,10 +114,10 @@
       "label": "macOS Apple Silicon",
       "detail": "Portable .app archive",
       "fileType": "ZIP",
-      "fileName": "Yomi-Reader-2.2.0-macos-aarch64.app.zip",
-      "version": "2.2.0",
-      "url": "https://github.com/yomilab/yomi-rss-reader/releases/download/v2.2.0/Yomi-Reader-2.2.0-macos-aarch64.app.zip",
-      "size": 22323322
+      "fileName": "Yomi-Reader-2.2.1-macos-aarch64.app.zip",
+      "version": "2.2.1",
+      "url": "https://github.com/yomilab/yomi-rss-reader/releases/download/v2.2.1/Yomi-Reader-2.2.1-macos-aarch64.app.zip",
+      "size": 22325170
     },
     {
       "id": "mac-arm64",
@@ -140,10 +125,10 @@
       "label": "macOS Apple Silicon",
       "detail": "Recommended for M1, M2, M3, and newer Macs",
       "fileType": "DMG",
-      "fileName": "Yomi-Reader-2.2.0-macos-aarch64.dmg",
-      "version": "2.2.0",
-      "url": "https://github.com/yomilab/yomi-rss-reader/releases/download/v2.2.0/Yomi-Reader-2.2.0-macos-aarch64.dmg",
-      "size": 22492184
+      "fileName": "Yomi-Reader-2.2.1-macos-aarch64.dmg",
+      "version": "2.2.1",
+      "url": "https://github.com/yomilab/yomi-rss-reader/releases/download/v2.2.1/Yomi-Reader-2.2.1-macos-aarch64.dmg",
+      "size": 22495926
     },
     {
       "id": "mac-x64-zip",
@@ -151,10 +136,10 @@
       "label": "macOS Intel",
       "detail": "Portable .app archive",
       "fileType": "ZIP",
-      "fileName": "Yomi-Reader-2.2.0-macos-x86_64.app.zip",
-      "version": "2.2.0",
-      "url": "https://github.com/yomilab/yomi-rss-reader/releases/download/v2.2.0/Yomi-Reader-2.2.0-macos-x86_64.app.zip",
-      "size": 23068818
+      "fileName": "Yomi-Reader-2.2.1-macos-x86_64.app.zip",
+      "version": "2.2.1",
+      "url": "https://github.com/yomilab/yomi-rss-reader/releases/download/v2.2.1/Yomi-Reader-2.2.1-macos-x86_64.app.zip",
+      "size": 23069017
     },
     {
       "id": "mac-x64",
@@ -162,10 +147,10 @@
       "label": "macOS Intel",
       "detail": "For Intel-based Macs",
       "fileType": "DMG",
-      "fileName": "Yomi-Reader-2.2.0-macos-x86_64.dmg",
-      "version": "2.2.0",
-      "url": "https://github.com/yomilab/yomi-rss-reader/releases/download/v2.2.0/Yomi-Reader-2.2.0-macos-x86_64.dmg",
-      "size": 23226977
+      "fileName": "Yomi-Reader-2.2.1-macos-x86_64.dmg",
+      "version": "2.2.1",
+      "url": "https://github.com/yomilab/yomi-rss-reader/releases/download/v2.2.1/Yomi-Reader-2.2.1-macos-x86_64.dmg",
+      "size": 23230364
     },
     {
       "id": "windows-arm64-setup",
@@ -173,10 +158,10 @@
       "label": "Windows ARM64",
       "detail": "NSIS installer executable",
       "fileType": "EXE",
-      "fileName": "Yomi-Reader-2.2.0-windows-aarch64-setup.exe",
-      "version": "2.2.0",
-      "url": "https://github.com/yomilab/yomi-rss-reader/releases/download/v2.2.0/Yomi-Reader-2.2.0-windows-aarch64-setup.exe",
-      "size": 16520113
+      "fileName": "Yomi-Reader-2.2.1-windows-aarch64-setup.exe",
+      "version": "2.2.1",
+      "url": "https://github.com/yomilab/yomi-rss-reader/releases/download/v2.2.1/Yomi-Reader-2.2.1-windows-aarch64-setup.exe",
+      "size": 16508074
     },
     {
       "id": "windows-arm64",
@@ -184,10 +169,10 @@
       "label": "Windows ARM64",
       "detail": "For ARM-based Windows devices",
       "fileType": "MSI",
-      "fileName": "Yomi-Reader-2.2.0-windows-aarch64.msi",
-      "version": "2.2.0",
-      "url": "https://github.com/yomilab/yomi-rss-reader/releases/download/v2.2.0/Yomi-Reader-2.2.0-windows-aarch64.msi",
-      "size": 22077968
+      "fileName": "Yomi-Reader-2.2.1-windows-aarch64.msi",
+      "version": "2.2.1",
+      "url": "https://github.com/yomilab/yomi-rss-reader/releases/download/v2.2.1/Yomi-Reader-2.2.1-windows-aarch64.msi",
+      "size": 22061584
     },
     {
       "id": "windows-x64-setup",
@@ -195,10 +180,10 @@
       "label": "Windows x64",
       "detail": "NSIS installer executable",
       "fileType": "EXE",
-      "fileName": "Yomi-Reader-2.2.0-windows-x86_64-setup.exe",
-      "version": "2.2.0",
-      "url": "https://github.com/yomilab/yomi-rss-reader/releases/download/v2.2.0/Yomi-Reader-2.2.0-windows-x86_64-setup.exe",
-      "size": 17349971
+      "fileName": "Yomi-Reader-2.2.1-windows-x86_64-setup.exe",
+      "version": "2.2.1",
+      "url": "https://github.com/yomilab/yomi-rss-reader/releases/download/v2.2.1/Yomi-Reader-2.2.1-windows-x86_64-setup.exe",
+      "size": 17348662
     },
     {
       "id": "windows-x64",
@@ -206,9 +191,9 @@
       "label": "Windows x64",
       "detail": "Recommended for most Windows PCs",
       "fileType": "MSI",
-      "fileName": "Yomi-Reader-2.2.0-windows-x86_64.msi",
-      "version": "2.2.0",
-      "url": "https://github.com/yomilab/yomi-rss-reader/releases/download/v2.2.0/Yomi-Reader-2.2.0-windows-x86_64.msi",
+      "fileName": "Yomi-Reader-2.2.1-windows-x86_64.msi",
+      "version": "2.2.1",
+      "url": "https://github.com/yomilab/yomi-rss-reader/releases/download/v2.2.1/Yomi-Reader-2.2.1-windows-x86_64.msi",
       "size": 22647312
     }
   ]
